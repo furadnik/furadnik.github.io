@@ -6,7 +6,7 @@ UA = ("#0057B7", "#FFDD00")
 PRIDE = ("#E40303", "#FF8C00", "#FFED00", "#008026", "#004CFF", "#732982")
 
 DATES = {
-    (17, 10): (TRICOLOR, "https://en.wikipedia.org/wiki/Velvet_Revolution"),
+    (17, 11): (TRICOLOR, "https://en.wikipedia.org/wiki/Velvet_Revolution"),
     (24, 2): (UA, "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"),
     (28, 6): (PRIDE, "https://en.wikipedia.org/wiki/Pride_Month"),
 }
